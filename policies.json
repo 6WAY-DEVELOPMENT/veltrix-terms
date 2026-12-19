@@ -1,0 +1,134 @@
+{
+  "privacy": [
+    [
+      "About VELTRIX",
+      "VELTRIX is a Discord security bot designed to help server administrators protect their communities through security, moderation, anti-nuke protection, and server management features."
+    ],
+    [
+      "What Data Do We Store?",
+      "VELTRIX may store information necessary to provide and operate its features, including:",
+      [
+        "Server ID: To identify the Discord server where VELTRIX is installed.",
+        "User ID: When required for moderation, security, or member-related features.",
+        "Server Configuration: Security settings, anti-nuke configurations, permissions, and other administrator-defined settings.",
+        "Moderation Records: Information required to manage moderation and security actions, if those features are enabled."
+      ],
+      "We aim to collect and retain only the information necessary for the bot's functionality."
+    ],
+    [
+      "How Do We Use the Data?",
+      "Stored information may be used to:",
+      [
+        "Provide and operate VELTRIX features.",
+        "Protect Discord servers against unauthorized actions.",
+        "Monitor and manage security configurations.",
+        "Provide moderation functionality.",
+        "Prevent abuse and misuse of the bot.",
+        "Troubleshoot technical issues and improve reliability."
+      ]
+    ],
+    [
+      "Data Access",
+      "Stored information may be accessed by the VELTRIX Development Team and authorized staff when necessary for maintenance, security, development, or support.",
+      "We do not intentionally sell users' or servers' stored data."
+    ],
+    [
+      "Data Retention",
+      "Information is retained only for as long as reasonably necessary to operate VELTRIX and provide its features.",
+      "Information that is no longer required may be deleted."
+    ],
+    [
+      "Data Deletion",
+      "Server administrators may request deletion of their server's stored information by contacting the VELTRIX Development Team through the official support server.",
+      "Users may also request deletion of applicable user-related information.",
+      "Removing VELTRIX from a server does not necessarily delete previously stored information. A separate deletion request may be required."
+    ],
+    [
+      "Third-Party Services",
+      "VELTRIX operates through Discord's platform and APIs.",
+      "Discord independently processes information according to its own Privacy Policy and Terms of Service."
+    ],
+    [
+      "Data Security",
+      "We take reasonable measures to protect stored information against unauthorized access, misuse, or disclosure.",
+      "However, no online service can guarantee absolute security."
+    ],
+    [
+      "Changes to This Privacy Policy",
+      "We may update this Privacy Policy when necessary to reflect changes to VELTRIX, its features, or its data practices.",
+      "Significant changes may be announced through our official support server."
+    ],
+    [
+      "Contact Us",
+      "For questions, concerns, or data deletion requests, contact the VELTRIX Development Team through our official support server."
+    ],
+    [
+      "Acceptance",
+      "By adding or using VELTRIX, you acknowledge that you have read and understood this Privacy Policy."
+    ]
+  ],
+  "terms": [
+    [
+      "Acceptance of Terms",
+      "By using VELTRIX, you agree to follow these Terms of Service and all applicable Discord policies."
+    ],
+    [
+      "Use of VELTRIX",
+      "VELTRIX provides Discord server security, moderation, anti-nuke protection, and related server-management functionality.",
+      "You agree not to misuse the bot or interfere with its intended operation."
+    ],
+    [
+      "User Responsibilities",
+      "Server owners and administrators are responsible for:",
+      [
+        "Configuring VELTRIX correctly.",
+        "Managing bot permissions and roles.",
+        "Using security features responsibly.",
+        "Ensuring that their server follows Discord's rules.",
+        "Maintaining appropriate access to administrative commands."
+      ]
+    ],
+    [
+      "Prohibited Activities",
+      "You must not:",
+      [
+        "Exploit or intentionally abuse VELTRIX features.",
+        "Attempt unauthorized access to the bot or its systems.",
+        "Interfere with the bot's infrastructure.",
+        "Use the bot to violate Discord's Terms of Service.",
+        "Intentionally disrupt the bot's functionality."
+      ]
+    ],
+    [
+      "Availability and Service Changes",
+      "We aim to keep VELTRIX available and operational. However, we do not guarantee uninterrupted service.",
+      "We reserve the right to modify, update, suspend, or discontinue features when necessary."
+    ],
+    [
+      "Restrictions and Termination",
+      "We may restrict or terminate access to VELTRIX if its usage involves abuse, exploitation, or violations of these Terms."
+    ],
+    [
+      "Limitation of Liability",
+      "VELTRIX is provided on an \"as available\" basis.",
+      "To the extent permitted by applicable law, the development team is not liable for damages arising from service interruptions, configuration errors, or misuse of the bot."
+    ],
+    [
+      "Third-Party Services",
+      "VELTRIX operates through Discord. Your use of Discord remains subject to Discord's own Terms of Service and policies."
+    ],
+    [
+      "Changes to These Terms",
+      "We reserve the right to update these Terms of Service when necessary.",
+      "Continued use of VELTRIX after changes are published constitutes acceptance of the updated Terms."
+    ],
+    [
+      "Contact Us",
+      "For questions or support, contact the VELTRIX Development Team through our official support server."
+    ],
+    [
+      "Acceptance",
+      "By inviting or using VELTRIX, you acknowledge that you have read, understood, and agreed to these Terms of Service."
+    ]
+  ]
+}
