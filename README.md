@@ -21,10 +21,10 @@ The website is static. Publish the HTML files and style.css together. No server-
 
 Open your application at https://discord.com/developers/applications and find the Terms of Service URL and Privacy Policy URL fields in its settings.
 
-For a Pages site at `https://YOUR-USERNAME.github.io/veltrix-site/`, enter:
+For a Pages site at `https://6WAY-DEVELOPMENT.github.io/veltrix-site/`, enter:
 
-- Terms of Service URL: `https://YOUR-USERNAME.github.io/veltrix-site/terms.html`
-- Privacy Policy URL: `https://YOUR-USERNAME.github.io/veltrix-site/privacy.html`
+- Terms of Service URL: `https://6WAY-DEVELOPMENT.github.io/veltrix-site/terms.html`
+- Privacy Policy URL: `https://6WAY-DEVELOPMENT.github.io/veltrix-site/privacy.html`
 
 Replace the username and repository name with your actual values. Save the application settings. If you use another host, use its public HTTPS addresses instead.
 
